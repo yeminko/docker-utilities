@@ -1,0 +1,30 @@
+# Docker related files
+*.log
+Dockerfile.swp
+docker-compose.override.yml
+.dockerignore
+
+# Docker volumes and data
+volumes/
+data/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Docker Compose
+docker-compose.yml.bak
+
+# Container logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
