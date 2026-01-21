@@ -48,14 +48,11 @@ MYSQL_PASSWORD=your_password
 ```bash
 docker exec -it mysql-local mysql -u <your_username> -p
 # Enter your password when prompted
-
-# (or)
-mysql -h localhost -P 3306 -u root -p
 ```
 
 **Using Application:**
 
-```
+```properties
 mysql://<your_username>:<your_password>@localhost:3306/your_database
 ```
 
